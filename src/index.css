@@ -1,0 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Lora:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'DM Sans', 'Noto Sans Devanagari', sans-serif;
+  --font-serif: 'Lora', 'Noto Sans Devanagari', serif;
+  --color-maroon: #7f1d1d;
+  --breakpoint-md: 50rem;
+}

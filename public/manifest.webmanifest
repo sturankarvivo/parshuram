@@ -1,0 +1,13 @@
+{
+  "name": "Jai Parshuram Brahmin Seva Sanstha, District Sangli",
+  "short_name": "Jai Parshuram",
+  "description": "Connect with your Sangli community, discover local businesses and preserve your family heritage.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#fffbf5",
+  "theme_color": "#7f2826",
+  "icons": [
+    { "src": "/community-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
